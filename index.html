@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pari Rajinikanth | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-logo">PR</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <div class="hero-left">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="neon-text">PARI RAJINIKANTH</h1>
+        <h2 class="hero-title">AI & Data Science Student | Aspiring Data Analyst</h2>
+        <p class="hero-intro">First-year B.Tech AI & DS student at Sri Sairam Engineering College</p>
+        <a href="resume 24.pdf" download class="btn neon-btn">
+          <i class="fas fa-download"></i> Download Resume
+        </a>
+        <a href="resume 24.pdf" target="_blank" class="btn neon-btn" style="margin-left: 1rem;">
+          <i class="fas fa-eye"></i> View Resume
+        </a>
+      </div>
+      <div class="hero-right">
+        <div class="hero-logo">
+          <span class="logo-text">PR</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="section-title neon-text-sm">About Me</h2>
+    <div class="about-container">
+      <div class="about-left">
+        <div class="about-text">
+          <p>
+            I'm a passionate first-year B.Tech Artificial Intelligence & Data Science student at
+            <strong>Sri Sairam Engineering College</strong>. I'm driven by curiosity in AI, data analysis,
+            and using technology to solve real-world problems.
+          </p>
+          <p>
+            Beyond academics, I'm actively involved in <strong>social activities</strong> and the <strong>Leo Club</strong>,
+            serving as a <strong>Student Ambassador for NextStep Learning</strong> — promoting learning programs,
+            engaging with students, and supporting community initiatives.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-value neon-cyan">451/500</span>
+            <span class="stat-label">SSLC</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value neon-cyan">545/600</span>
+            <span class="stat-label">HSC (Cutoff: 184.5)</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value neon-cyan">9.0</span>
+            <span class="stat-label">Current GPA</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-right">
+        <img src="my image1.jpeg" alt="Pari Rajinikanth" class="profile-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <h2 class="section-title neon-text-sm">Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class="fab fa-python skill-icon"></i>
+        <h3>Python</h3>
+        <div class="progress-bar"><div class="progress" data-width="85"></div></div>
+        <span>85%</span>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-database skill-icon"></i>
+        <h3>SQL</h3>
+        <div class="progress-bar"><div class="progress" data-width="85"></div></div>
+        <span>85%</span>
+      </div>
+      <div class="skill-card">
+        <i class="fab fa-html5 skill-icon"></i>
+        <h3>HTML</h3>
+        <div class="progress-bar"><div class="progress" data-width="85"></div></div>
+        <span>85%</span>
+      </div>
+      <div class="skill-card">
+        <i class="fas fa-robot skill-icon"></i>
+        <h3>AI Tools</h3>
+        <div class="progress-bar"><div class="progress" data-width="85"></div></div>
+        <span>85%</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section">
+    <h2 class="section-title neon-text-sm">Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2023</span>
+          <h3>SSLC</h3>
+          <p>Scored 451/500 — Strong academic foundation</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2025</span>
+          <h3>HSC</h3>
+          <p>Scored 545/600 (Cutoff: 184.5) — Excellence in higher secondary</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2025 – Present</span>
+          <h3>B.Tech AI & Data Science</h3>
+          <p>Sri Sairam Engineering College — Current GPA: 9.0</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2 class="section-title neon-text-sm">Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-file-alt"></i></div>
+        <h3>Resume Builder</h3>
+        <p>Built a resume builder tool that helps users create professional resumes with customizable templates and real-time preview.</p>
+        <button class="btn neon-btn-sm">View Project</button>
+      </div>
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-user-graduate"></i></div>
+        <h3>Student Performance Dashboard</h3>
+        <p>Built an interactive dashboard to track and visualize student academic performance metrics and progress.</p>
+        <button class="btn neon-btn-sm">View Project</button>
+      </div>
+      <div class="project-card">
+        <div class="project-icon"><i class="fas fa-globe"></i></div>
+        <h3>Basic Portfolio Website</h3>
+        <p>Designed and developed a personal portfolio website with modern UI, neon theme, and responsive layout.</p>
+        <button class="btn neon-btn-sm">View Project</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2 class="section-title neon-text-sm">Contact Me</h2>
+    <div class="contact-container">
+      <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn neon-btn">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <div class="info-item">
+          <i class="fas fa-phone neon-cyan"></i>
+          <span>+91 9344503565</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-envelope neon-cyan"></i>
+          <span>pari44606@gmail.com</span>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt neon-cyan"></i>
+          <span>Tamil Nadu, India</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 Pari Rajinikanth. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
